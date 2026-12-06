@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Order ahead</title><meta name="theme-color" content="#5a2f16">
+<link rel="icon" type="image/svg+xml" href="/hotsip.svg"><link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<div class="hn-strip"><a class="hn-logo" href="/"><img src="/hotsip.svg" alt="" width="26" height="26">Hotsip</a><span class="hn-note">Order ahead · skip the wait</span></div>
+<header class="hero"><div class="hero-in">
+  <div class="brand"><img class="logo" id="logo" alt="" hidden><div><div class="eyebrow">Order ahead · skip the wait</div><h1 id="cafeName">Loading…</h1></div></div>
+  <div class="chips" id="chips"></div>
+</div></header>
+<nav class="cats" id="catsNav" hidden><div class="cats-in" id="cats"></div></nav>
+<div class="wrap">
+  <div id="banners"></div>
+  <div id="menu"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  <div id="checkout" hidden>
+    <button class="back" id="backBtn">← Back to menu</button>
+    <h2 class="cat">Your order</h2>
+    <div class="card" id="summary"></div>
+    <div class="card">
+      <label for="name" style="margin-top:0">Your name</label><input id="name" type="text" autocomplete="name" maxlength="60">
+      <label for="phone">Phone number</label><input id="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="15">
+      <label>When will you pick it up?</label>
+      <div class="pill">
+        <label><input type="radio" name="pk" value="asap" checked><span>As soon as ready</span></label>
+        <label><input type="radio" name="pk" value="time"><span>At a set time</span></label>
+      </div>
+      <div id="timeBox" hidden><input id="pickTime" type="time"></div>
+      <div class="mute" id="pickHint" style="font-size:13px;margin-top:8px"></div>
+      <label for="note">Note for the cafe (optional)</label>
+      <textarea id="note" rows="2" maxlength="200" placeholder="e.g. less sugar in the chai"></textarea>
+    </div>
+    <div class="err" id="err"></div>
+  </div>
+  <footer class="legal-foot" id="legal"></footer>
+</div>
+<div class="bar"><button class="cartbtn" id="mainBtn" disabled><span class="l" id="barL"></span><span class="m" id="barM">Loading menu…</span><span class="r" id="barR"></span></button></div>
+<script src="/common.js"></script>
+<script src="/customer.js"></script>
+</body></html>

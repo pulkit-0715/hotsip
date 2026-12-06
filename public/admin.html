@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Orders</title><meta name="theme-color" content="#8a4b14">
+<link rel="manifest" id="mf"><link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/svg+xml" href="/hotsip.svg"><link rel="stylesheet" href="/style.css">
+<style>
+.tabs{display:flex;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:56px;z-index:4}
+.tabs button{flex:1;border:0;background:none;padding:13px 0;font-size:14px;font-weight:700;color:var(--mute);border-bottom:3px solid transparent}
+.tabs button.on{color:var(--brown);border-color:var(--brown)}
+.ord{border-left:6px solid var(--line)}.ord.new{border-left-color:var(--bad);background:#fff7f5}.ord.preparing{border-left-color:var(--warn)}.ord.ready{border-left-color:var(--ok)}
+.ord .no{font-size:30px;font-weight:800}.ord .meta{color:var(--mute);font-size:14px}
+.ord ul{margin:8px 0;padding-left:20px}.ord .note{background:#fff3cd;border-radius:8px;padding:6px 10px;margin:6px 0;font-size:14px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.stat{display:flex;justify-content:space-between;align-items:center;margin:12px 0;font-weight:600}
+.mrow{display:grid;grid-template-columns:1fr 84px;gap:8px;margin-bottom:6px}
+.mrow2{display:flex;gap:14px;align-items:center;font-size:14px;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.mrow2 label{margin:0;font-weight:500;display:flex;gap:5px;align-items:center}.mrow2 input{width:auto}
+.hide{display:none!important}
+#login{max-width:340px;margin:60px auto;padding:0 18px;text-align:center}
+.top .r{float:right;display:flex;gap:8px}.top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:8px;padding:7px 10px;font-size:13px}
+</style></head><body>
+<div id="login" class="hide">
+  <h2 id="lname">Owner login</h2>
+  <p class="mute">Enter your PIN</p>
+  <input id="pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" style="text-align:center;font-size:24px;letter-spacing:6px">
+  <div class="err" id="lerr"></div>
+  <button class="btn" id="lbtn" style="margin-top:12px">Log in</button>
+</div>
+<div id="setpin" class="hide" style="max-width:340px;margin:60px auto;padding:0 18px;text-align:center">
+  <h2>Choose your own PIN</h2>
+  <p class="mute">The PIN you were given is temporary. Pick a new 4 to 8 digit PIN that only you know.</p>
+  <input id="spin" type="password" inputmode="numeric" maxlength="8" style="text-align:center;font-size:24px;letter-spacing:6px">
+  <div class="err" id="serr"></div>
+  <button class="btn" id="sbtn" style="margin-top:12px">Save PIN</button>
+</div>
+<div id="app" class="hide">
+  <header class="top"><div class="r"><button id="soundBtn">🔕 Sound off</button></div><a href="/" title="Hotsip home" style="float:left;margin:0 10px 0 0"><img src="/hotsip.svg" alt="Hotsip" width="34" height="34" style="border-radius:9px;display:block"></a><h1 id="cname">Orders</h1><small id="conn">connecting…</small></header>
+  <div class="tabs"><button data-t="orders" class="on">Orders</button><button data-t="menu">Menu</button><button data-t="offers">Offers &amp; FAQ</button><button data-t="insights">Insights</button><button data-t="settings">Settings</button></div>
+  <div class="wrap">
+    <section id="t-orders"></section>
+    <section id="t-menu" class="hide"></section>
+    <section id="t-offers" class="hide"></section>
+    <section id="t-insights" class="hide"></section>
+    <section id="t-settings" class="hide"></section>
+  </div>
+</div>
+<script src="/common.js"></script>
+<script src="/admin.js"></script>
+</body></html>

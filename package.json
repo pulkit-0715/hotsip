@@ -1,0 +1,26 @@
+{
+  "name": "cafe-order",
+  "version": "0.1.0",
+  "description": "QR pre-order and prepaid pickup for cafes. Multi-cafe, free-tier friendly.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "create-cafe": "node scripts/create-cafe.js",
+    "seed": "node scripts/seed.js",
+    "test": "node scripts/e2e-test.js",
+    "test:demo": "node scripts/e2e-round5.js",
+    "setup-nbl": "node scripts/setup-nbl.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^5.1.0",
+    "jsqr": "^1.4.0",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.13.0",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin dashboard | Hotsip</title><meta name="robots" content="noindex"><meta name="theme-color" content="#4a2410">
+<link rel="icon" type="image/svg+xml" href="/hotsip.svg"><link rel="stylesheet" href="/site.css">
+<style>
+body{background:#fbf6ee}.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .w{display:flex;align-items:center;gap:12px;height:62px}.top .sp{flex:1}
+.wrap{max-width:980px;margin:0 auto;padding:22px 20px 70px}
+h2.sec{font-size:24px;margin:30px 0 12px;display:flex;align-items:center;gap:10px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:760px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}.tile small{color:var(--mute);font-weight:600}.tile b{display:block;font-size:26px;margin-top:2px;font-family:var(--serif)}
+.cl{display:grid;gap:14px}@media(min-width:760px){.cl{grid-template-columns:1fr 1fr}}
+.cc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.cc .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.cc h3{font-size:20px}.cc .id{color:var(--mute);font-size:13px}
+.pill{display:inline-block;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700;background:#eee;margin:2px 4px 2px 0}.pill.ok{background:#dff3e4;color:#17692e}.pill.bad{background:#fde2e0;color:#a3261b}.pill.warn{background:#fff0cc;color:#8a5a00}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin:12px 0}.g div{font-size:13px;color:var(--mute)}.g b{display:block;font-size:19px;color:var(--ink)}
+.meta{font-size:13px;color:var(--mute)}.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.lead-c{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.lead-c .hd{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.btn.ok{background:#2e9163;color:#fff}.btn.bad{background:#fff;color:#a3261b;border:1.5px solid #f0c4be}
+.modal{position:fixed;inset:0;background:rgba(30,15,6,.6);display:grid;place-items:center;z-index:60;padding:18px}
+.modal .box{background:#fff;border-radius:22px;max-width:460px;width:100%;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.cred{background:var(--tint);border:1px dashed #e0b97d;border-radius:14px;padding:14px;margin:14px 0;font-size:17px}.cred b{font-family:ui-monospace,Menlo,monospace}
+.acts{align-items:center}.acts .btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;font-size:14px;line-height:1.1;text-decoration:none;box-sizing:border-box;width:auto}
+details.add{background:#fff}.empty{color:var(--mute);padding:14px 0}
+</style></head><body>
+<div id="app" hidden>
+<header class="top"><div class="w"><a class="logo-l" href="/" aria-label="Hotsip home"><img src="/hotsip.svg" alt="" width="34" height="34"><span id="pn">Hotsip</span></a><span class="pill ok" style="margin:0" id="who">Admin</span><span class="sp"></span><button class="btn g sm" id="out">Log out</button></div></header>
+<div class="wrap" id="root"></div></div>
+<script src="/platform.js"></script></body></html>
