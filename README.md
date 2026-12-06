@@ -173,3 +173,4 @@ Owners use "Forgot your password?" on the log in page (cafe ID + registered phon
 - `npm test` needs the test server started with `ALLOW_DEMO_PUBLIC=1`; `npm run test:demo` needs it started without.
 # hotsip
 # hotsip
+# hotsip
